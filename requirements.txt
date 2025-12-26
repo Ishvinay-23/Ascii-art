@@ -1,7 +1,0 @@
-# Minimal requirements for Student Feedback Survey Analysis
-# Adjust versions as needed for your environment
-pandas
-numpy
-matplotlib
-gradio
-
